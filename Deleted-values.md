@@ -4,10 +4,10 @@ Reason: EMPTY/NULL
 SQL query:
 
 ```sql
-SELECT envelope_sender_person5_korbo_label
+SELECT <page_name>
 FROM bur_letter
-WHERE envelope_sender_person5_korbo_label IS NOT NULL
-OR envelope_sender_person5_korbo_label != '';
+WHERE <page_name> IS NOT NULL
+OR <page_name> != '';
 ```
 
 + place_compilation
