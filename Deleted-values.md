@@ -1,6 +1,14 @@
 Column deleted in OpenRefine:
 
 Reason: EMPTY/NULL
+SQL query:
+
+```sql
+SELECT envelope_sender_person5_korbo_label
+FROM bur_letter
+WHERE envelope_sender_person5_korbo_label IS NOT NULL
+OR envelope_sender_person5_korbo_label != '';
+```
 
 + place_compilation
 + response_letter_url
