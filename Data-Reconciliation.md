@@ -12,7 +12,7 @@
 
 ## Reconciled with wikidata ids using freebase ids
 
-**Database**: korbo  
+**Database**: item  
 **Table**: item  
 **Software used**: Openrefine  
 #### Changes:  
@@ -37,7 +37,7 @@ where value is the freebase identifier
 
 ## Added Images based on wikidata id
 
-**Database**: korbo    
+**Database**: item    
 **Table**: item  
 **Software used**: Openrefine   
 #### Changes:    
