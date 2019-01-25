@@ -1,9 +1,21 @@
 # List of data cleaning and reconciliation steps
 
+<!-- MarkdownTOC -->
+
+- [Reconciled with wikidata ids using freebase ids](#reconciled-with-wikidata-ids-using-freebase-ids)
+- [Added Images based on wikidata id](#added-images-based-on-wikidata-id)
+
+<!-- /MarkdownTOC -->
+
 
 Software used: Openrefine
 
 ## Reconciled with wikidata ids using freebase ids
+
+**Database**: korbo  
+**Table**: item  
+#### Changes:  
+
 
 Translation of SPARQL query:
 
@@ -23,6 +35,11 @@ in Openrefine:
 where value is the freebase identifier
 
 ## Added Images based on wikidata id
+
+**Database**: korbo    
+**Table**: item   
+#### Changes:    
+
 
 Translation of SPARQL query:
 
