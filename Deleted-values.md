@@ -1,14 +1,17 @@
-Column deleted in OpenRefine:
+Series of column to be deleted
 
 Reason: EMPTY/NULL
-SQL query:
+Verification with SQL query:
 
 ```sql
-SELECT <page_name>
+SELECT <table_name>
 FROM bur_letter
-WHERE <page_name> IS NOT NULL
-OR <page_name> != '';
+WHERE <table_name> IS NOT NULL
+OR <table_name> != '';
 ```
+<table_name> is a variable indicating the name of the table.
+
+Column deleted in OpenRefine:
 
 + place_compilation
 + response_letter_url
