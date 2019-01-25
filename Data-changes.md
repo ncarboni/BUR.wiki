@@ -1,4 +1,4 @@
-#List of data cleaning and reconciliation steps
+# List of data cleaning and reconciliation steps
 
 
 Software used: Openrefine
