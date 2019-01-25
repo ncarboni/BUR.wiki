@@ -1,4 +1,4 @@
 + [[Home]]
-+ [[Data Source]] 
++ [[Data Sources]] 
 + [[Data Curation]]
   + [[Data Reconciliation]]
