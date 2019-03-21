@@ -49,6 +49,11 @@ Place Death
 ```
 "http://localhost:3030/freebase?query=" + escape("SELECT ?place WHERE {<" + value + "> <http://rdf.freebase.com/ns/people.deceased_person.place_of_death> ?place .} LIMIT 1", 'url')
 ```
++
+
+```
+"http://localhost:3030/freebase?query=" + escape("SELECT ?itemLabel WHERE {<" + value + "> <http://rdf.freebase.com/ns/type.object.name> ?itemLabel . FILTER (lang(?itemLabel) = 'en')} LIMIT 1", 'url')
+```
 
 Object name en
 
