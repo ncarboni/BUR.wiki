@@ -73,3 +73,8 @@ Object description
 ```
 "http://localhost:3030/freebase?query=" + escape("SELECT ?description WHERE {<" + value + "> <http://rdf.freebase.com/ns/common.topic.description> ?description . } LIMIT 1", 'url')
 ```
+
+
+## Issues
+
+Loaded only a subset of Freebase. Some queries have no results because the path requires to cross too many nodes
