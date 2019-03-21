@@ -34,48 +34,48 @@ type.object.name
 
 #### Date Birth
 
-```
+```sparql
 "http://localhost:3030/freebase?query=" + escape("SELECT ?date WHERE {<" + value + "> <http://rdf.freebase.com/ns/people.person.date_of_birth> ?date .} LIMIT 1", 'url')
 ```
 
 #### Date Death
 
-```
+```sparql
 "http://localhost:3030/freebase?query=" + escape("SELECT ?date WHERE {<" + value + "> <http://rdf.freebase.com/ns/people.deceased_person.date_of_death> ?date .} LIMIT 1", 'url')
 ```
 
 #### Place Death
 
-```
+```sparql
 "http://localhost:3030/freebase?query=" + escape("SELECT ?place WHERE {<" + value + "> <http://rdf.freebase.com/ns/people.deceased_person.place_of_death> ?place .} LIMIT 1", 'url')
 ```
 &
 
-```
+```sparql
 "http://localhost:3030/freebase?query=" + escape("SELECT ?itemLabel WHERE {<" + value + "> <http://rdf.freebase.com/ns/type.object.name> ?itemLabel . FILTER (lang(?itemLabel) = 'en')} LIMIT 1", 'url')
 ```
 
 #### Object name en
 
-```
+```sparql
 "http://localhost:3030/freebase?query=" + escape("SELECT ?itemLabel WHERE {<" + value + "> <http://rdf.freebase.com/ns/type.object.name> ?itemLabel . FILTER (lang(?itemLabel) = 'en')} LIMIT 1", 'url')
 ```
 
 #### Object name de
 
-```
+```sparql
 "http://localhost:3030/freebase?query=" + escape("SELECT ?itemLabel WHERE {<" + value + "> <http://rdf.freebase.com/ns/type.object.name> ?itemLabel . FILTER (lang(?itemLabel) = 'de')} LIMIT 1", 'url')
 ```
 
 #### Object name it
 
-```
+```sparql
 "http://localhost:3030/freebase?query=" + escape("SELECT ?itemLabel WHERE {<" + value + "> <http://rdf.freebase.com/ns/type.object.name> ?itemLabel . FILTER (lang(?itemLabel) = 'it')} LIMIT 1", 'url')
 ```
 
 #### Object description
 
-```
+```sparql
 "http://localhost:3030/freebase?query=" + escape("SELECT ?description WHERE {<" + value + "> <http://rdf.freebase.com/ns/common.topic.description> ?description . } LIMIT 1", 'url')
 ```
 
