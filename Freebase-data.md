@@ -64,7 +64,9 @@ Object name de
 
 Object name it
 
+```
 "http://localhost:3030/freebase?query=" + escape("SELECT ?itemLabel WHERE {<" + value + "> <http://rdf.freebase.com/ns/type.object.name> ?itemLabel . FILTER (lang(?itemLabel) = 'it')} LIMIT 1", 'url')
+```
 
 Object description
 
