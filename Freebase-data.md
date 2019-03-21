@@ -15,7 +15,7 @@ http://localhost:3030/freebase?query=SELECT ?subject ?predicate ?object WHERE {<
 
 ## Interesting properties Persons
 
-people.person.nationality. 
+people.person.nationality  
 people.deceased_person  
 people.family  
 people.family_member  
@@ -46,13 +46,9 @@ type.object.name
 
 #### Place Death
 
-```sparql
-"http://localhost:3030/freebase?query=" + escape("SELECT ?place WHERE {<" + value + "> <http://rdf.freebase.com/ns/people.deceased_person.place_of_death> ?place .} LIMIT 1", 'url')
-```
-&
 
-```sparql
-"http://localhost:3030/freebase?query=" + escape("SELECT ?itemLabel WHERE {<" + value + "> <http://rdf.freebase.com/ns/type.object.name> ?itemLabel . FILTER (lang(?itemLabel) = 'en')} LIMIT 1", 'url')
+```
+"http://localhost:3030/freebase?query=" + escape("SELECT ?placeName WHERE {<" + value + "> <http://rdf.freebase.com/ns/people.deceased_person.place_of_death> ?place . ?place <http://rdf.freebase.com/ns/type.object.name> ?placeName . FILTER (lang(?placeName) = 'en')} LIMIT 1", 'url')
 ```
 
 #### Object name en
