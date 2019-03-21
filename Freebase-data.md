@@ -79,6 +79,18 @@ type.object.name
 "http://localhost:3030/freebase?query=" + escape("SELECT ?description WHERE {<" + value + "> <http://rdf.freebase.com/ns/common.topic.description> ?description . } LIMIT 1", 'url')
 ```
 
+#### Place of birth
+
+```
+"http://localhost:3030/freebase?query=" + escape("SELECT ?placeName WHERE {<" + value + "> <http://rdf.freebase.com/ns/people.person.place_of_birth> ?place . ?place <http://rdf.freebase.com/ns/type.object.name> ?placeName . FILTER (lang(?placeName) = 'en') }", 'url')
+```
+
+
+#### Nationality
+
+```
+"http://localhost:3030/freebase?query=" + escape("SELECT ?placeName WHERE {<" + value + "> <http://rdf.freebase.com/ns/people.person.nationality> ?place . ?place <http://rdf.freebase.com/ns/type.object.name> ?placeName . FILTER (lang(?placeName) = 'en') }", 'url')
+```
 
 ## Issues
 
