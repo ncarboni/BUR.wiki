@@ -13,7 +13,7 @@ Example
 http://localhost:3030/freebase?query=SELECT ?subject ?predicate ?object WHERE {<http://rdf.freebase.com/ns/m.035wpv> ?predicate ?object}LIMIT 25
 ```
 
-## Interesting properties
+## Interesting properties Persons
 
 people.person.nationality. 
 people.deceased_person  
