@@ -15,19 +15,19 @@ http://localhost:3030/freebase?query=SELECT ?subject ?predicate ?object WHERE {<
 
 ## Interesting properties
 
-people.person.nationality
-people.deceased_person
-people.family
-people.family_member
-people.measured_person
-people.person
-people.place_of_interment
-people.deceased_person.date_of_burial
-people.deceased_person.date_of_death
-people.person.date_of_birth
-people.person.place_of_birth
-common.topic.description
-type.object.name
+people.person.nationality. 
+people.deceased_person  
+people.family  
+people.family_member  
+people.measured_person  
+people.person  
+people.place_of_interment  
+people.deceased_person.date_of_burial  
+people.deceased_person.date_of_death  
+people.person.date_of_birth  
+people.person.place_of_birth  
+common.topic.description  
+type.object.name  
 
 
 ## Queries
