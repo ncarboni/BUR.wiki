@@ -2,4 +2,5 @@
 + [[Data Sources]] 
 + [[Data Curation]]
   + [[Data Reconciliation]]
+     + [[Freebase data]]
   + [[Deleted Values]]
