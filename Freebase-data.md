@@ -88,7 +88,7 @@ type.object.name
 "http://localhost:3030/freebase?query=" + escape("SELECT ?placeName WHERE {<" + value + "> <http://rdf.freebase.com/ns/people.person.nationality> ?place . ?place <http://rdf.freebase.com/ns/type.object.name> ?placeName . FILTER (lang(?placeName) = 'en') }", 'url')
 ```
 
-### Equivalent URI
+#### Equivalent URI
 
 ```
 "http://localhost:3030/freebase?query=" + escape("SELECT ?o WHERE {<" + value + "> <http://rdf.freebase.com/ns/common.topic.topic_equivalent_webpage> ?o . } ", 'url')
