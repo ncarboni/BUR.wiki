@@ -1,6 +1,6 @@
 # URI construction
 
-### base uri
+### Base uri
 
 https://burckhardtsource.org/data/
 
