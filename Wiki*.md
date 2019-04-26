@@ -2,7 +2,7 @@
 Taking the URL of the images extracted from Wikidata using the API of Wikimedia Commons
 
 ```
-"http://en.wikipedia.org/w/api.php?action=query&list=allimages&aiprop=url&format=xml&ailimit=1&aifrom=" + value
+"https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url&titles=" + escape("File:" + value, 'url')
 ```
 
 
