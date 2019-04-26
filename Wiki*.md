@@ -1,7 +1,9 @@
 ## Wiki Commons
 Taking the URL of the images extracted from Wikidata using the API of Wikimedia Commons
 
-`"http://en.wikipedia.org/w/api.php?action=query&list=allimages&aiprop=url&format=xml&ailimit=1&aifrom=" + value`
+```
+"http://en.wikipedia.org/w/api.php?action=query&list=allimages&aiprop=url&format=xml&ailimit=1&aifrom=" + value
+```
 
 
 ## Wikidata
