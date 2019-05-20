@@ -60,3 +60,29 @@ in Openrefine:
 ```
 
 where value is the wikidata class id
+
+
+## Reconciled with wikidata ids using Bildindex der Kunst und Architektur ID
+
+**Database**: item  
+**Table**: item  
+**Software used**: Openrefine  
+#### Changes:  
+
+
+Translation of SPARQL query:
+
+
+```SPARQL
+SELECT ?entity {
+  ?entity wdt:P2092 "20369391" .
+}
+```
+
+in Openrefine:
+
+```
+"https://query.wikidata.org/sparql?query=SELECT%20%3Fentity%20%7B%0A%20%20%3Fentity%20wdt%3AP2092%20"+ '"' + value + '".%0A%7D'
+```
+
+where value is the Kunst und Architektur identifier
